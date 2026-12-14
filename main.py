@@ -4,6 +4,7 @@ from pathlib import Path
 
 # One scene, three anchors: a named neighbour, twenty minutes of
 # nodding, and a permanent twelve-percent stake in his boat.
+# The polite nod was never a signature, yet the harbour ledger disagrees.
 LINE = (
     "Sorry I'm late; I nodded through Mr. Hassan's boat story "
     "for 20 minutes and now I co-own 12% of it."
